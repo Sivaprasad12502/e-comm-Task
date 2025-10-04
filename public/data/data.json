@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+     "name": "SoundCore Life Q30 Wireless Headphones (Bluetooth 5.0, ANC, 40mm Drivers, 20H Playtime) | Over-Ear Hi-Res Audio, Foldable Design",
+    "image": "https://m.media-amazon.com/images/I/61SNaslx5FL._SY355_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/41-LcaT-aKL._SY300_SX300_QL70_FMwebp_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/71VxtLNVqWL._SY355_.jpg",
+    "price": "$99.99",
+    "rating": 2.6,
+    "description": "Experience superior sound quality with the SoundCore Life Q30 wireless headphones, featuring advanced Bluetooth 5.0, Active Noise Cancellation (ANC), and powerful 40mm drivers. With up to 20 hours of playtime, these over-ear headphones are perfect for immersive music, travel, work, or workouts. The foldable design ensures portability, while Hi-Res Audio certification guarantees crystal-clear sound across all genres..",
+    "specs": {
+      "battery_life": "20 hours",
+      "connectivity": "Bluetooth 5.0",
+      "noise_cancellation": true
+    }
+  },
+  {
+    "id": 2,
+     "name": "iQOO Neo 10R 5G (Moonknight Titanium, 8GB RAM, 256GB Storage) | Snapdragon 8s Gen 3 | India's Slimmest 6400mAh Phone | 90FPS Gaming",
+    "image": "https://m.media-amazon.com/images/I/71VV0kyOKCL._AC_SX679_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/81BHHuppE9L._AC_SX425_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/71IXcyAXC8L._AC_SX425_.jpg",
+    "price": "$799.99",
+    "rating": 4.8,
+    "description": "The iQOO Neo 10R 5G is built for performance lovers, boasting the powerful Snapdragon 8s Gen 3 processor, 8GB RAM, and 256GB storage. Whether you're a gamer or a multitasker, its support for 90FPS gaming, ultra-fast 5G connectivity, and stunning Moonknight Titanium finish make it stand out. It also features one of India’s slimmest 6400mAh batteries—delivering incredible endurance without the bulk..",
+    "specs": {
+      "screen_size": "6.5 inches",
+      "storage": "128 GB",
+      "camera": "48 MP dual"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Dell XPS 15 (2023) | Intel Core i7, 16GB RAM, 512GB SSD | 15.6\" Full HD+ Display, Backlit Keyboard, Windows 11",
+    "image": "https://m.media-amazon.com/images/I/61oHbqqqvJL._AC_SY355_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/71yB66ZUE1L._AC_SY355_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/71+pi+bBbBL._AC_SY355_.jpg",
+    "price": "$1,299.00",
+    "rating": 4.7,
+    "description": "The Dell XPS 15 (2023) is a productivity powerhouse, combining an Intel Core i7 processor, 16GB of RAM, and a lightning-fast 512GB SSD. The 15.6-inch Full HD+ display delivers vibrant visuals, making it perfect for content creation, editing, or streaming. With a backlit keyboard and sleek aluminum chassis, it's designed for both performance and premium portability, running smoothly on Windows 11..",
+    "specs": {
+      "processor": "Intel i7",
+      "ram": "16 GB",
+      "storage": "512 GB SSD"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Amazfit GTS 4 Smartwatch (1.4\" AMOLED Display, 7-Day Battery, 50M Water Resistance) | Fitness Tracker, Built-in Alexa",
+    "image": "https://m.media-amazon.com/images/I/71LYCCINQSL._SL1500_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/71CL6-tjfmL._SY355_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/71YH8-zxIUL._SY355_.jpg",
+    "price": "$199.99",
+    "rating": 3.4,
+    "description": "Stylish and intelligent, the Amazfit GTS 4 combines a vivid 1.4-inch AMOLED display with comprehensive health and fitness tracking. With built-in Alexa, 7-day battery life, and 50M water resistance, it's perfect for everyday wear, workouts, and outdoor adventures. Stay on top of your heart rate, sleep, steps, and more—all from your wrist..",
+    "specs": {
+      "display": "1.4 inch AMOLED",
+      "battery_life": "7 days",
+      "water_resistant": "50 meters"
+    }
+  },
+  {
+    "id": 5,
+   "name": "JBL Flip 6 Portable Bluetooth Speaker | 20W RMS | IPX7 Waterproof | 10 Hours Playtime | Dual Bass Radiators",
+    "image": "https://m.media-amazon.com/images/I/81l7mB5LhsL._AC_SY355_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/61jIE9+BgDL._AC_SY450_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/71jCksqtqwL._AC_SY450_.jpg",
+    "price": "$59.99",
+    "rating": 2.3,
+    "description": "Pump up the volume with the JBL Flip 6—a rugged, waterproof (IPX7) portable speaker delivering 20W RMS of powerful sound. Dual bass radiators ensure deep lows and rich audio, while the 10-hour battery keeps the party going all day. Ideal for poolside hangouts, beach trips, or backyard gatherings..",
+    "specs": {
+      "battery_life": "10 hours",
+      "output_power": "20W",
+      "waterproof": true
+    }
+  },
+{
+  "id": 6,
+  "name": "Redragon M602 RGB Wired Gaming Mouse | 7200 DPI, 7 Programmable Buttons, RGB Backlight, Ergonomic Grip",
+  "image": "https://m.media-amazon.com/images/I/61AcT0ZuO3L._AC_SY355_.jpg",
+  "image2": "https://m.media-amazon.com/images/I/81Sr2YceKWL._AC_SY355_.jpg",
+  "image3": "https://m.media-amazon.com/images/I/71ogW8jLA+L._AC_SY355_.jpg",
+  "price": "$49.99",
+  "rating": 4.5,
+  "description": "The Redragon M602 RGB Wired Gaming Mouse offers precision and comfort for competitive gamers. With a max DPI of 7200, 7 programmable buttons, and customizable RGB lighting, this ergonomic mouse provides responsive control and a tailored gaming experience. Designed for long gaming sessions, it's ideal for FPS, MOBA, and MMO titles.",
+  "specs": {
+    "dpi": "7200",
+    "buttons": 7,
+    "connectivity": "Wired USB",
+    "backlighting": "RGB",
+    "sensor_type": "Optical",
+    "programmable_buttons": true
+  }
+},
+
+  {
+    "id": 7,
+    "name": "Redragon K552 Mechanical Gaming Keyboard | Blue Switches, RGB Backlit, Tenkeyless Design, Metal Base",
+    "image": "https://m.media-amazon.com/images/I/71jPClBDPDL._AC_SY300_SX300_QL70_FMwebp_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/712vfWvw9RL._AC_SY355_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/8161VszBmOL._AC_SY355_.jpg",
+    "price": "$89.99",
+    "rating": 1.6,
+    "description": "Durable mechanical keyboard with blue switches, N-key rollover, and customizable RGB backlighting—ideal for typing enthusiasts and gamers.",
+    "specs": {
+      "switch_type": "Blue switches",
+      "key_rollover": "N-key",
+      "backlighting": "RGB"
+    }
+  },
+  {
+    "id": 8,
+    "name": "LG 27UL500 27-inch 4K UHD Monitor | IPS Display, HDR10, 3840x2160 Resolution | 60Hz Refresh Rate | AMD FreeSync",
+    "image": "https://m.media-amazon.com/images/I/61aQGfsJRzL._AC_SY300_SX300_QL70_FMwebp_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/71kc-NBEdNL._AC_SY355_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/81nuU7XV8sL._SX679_.jpg",
+    "price": "$399.99",
+    "rating": 3.4,
+    "description": "Enjoy breathtaking clarity and color accuracy with the LG 27UL500. Featuring a 27-inch 4K UHD IPS panel, HDR10 support, and AMD FreeSync technology, this monitor is perfect for professional creatives, gamers, or home office setups. The 60Hz refresh rate ensures smooth visuals, whether you're editing video or streaming 4K content..",
+    "specs": {
+      "resolution": "3840x2160",
+      "refresh_rate": "60 Hz",
+      "size": "27 inches"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Canon EOS 200D II DSLR Camera (24.2 MP, 18-55mm Lens) | Dual Pixel CMOS AF | 1080p Full HD Video | WiFi & Bluetooth Enabled",
+    "image": "https://m.media-amazon.com/images/I/71iKNJ6rVIL._SX522_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/61e8JvzTPyL._AC_SY355_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/612Wny5mH-L._AC_SY355_.jpg",
+    "price": "$699.99",
+    "rating": 2.7,
+    "description": "The Canon EOS 200D II is a compact DSLR that’s ideal for beginners and enthusiasts alike. With a 24.2 MP sensor, 1080p Full HD video capabilities, and a versatile 18–55mm lens, you can capture crisp photos and cinematic footage with ease. Dual Pixel CMOS AF enables fast, accurate focusing, while built-in WiFi and Bluetooth let you share content effortlessly..",
+    "specs": {
+      "megapixels": "24.2 MP",
+      "video": "1080p",
+      "lens": "18-55mm kit lens"
+    }
+  },
+  {
+    "id": 10,
+     "name": "Anker PowerCore Slim 10000mAh Portable Charger | Dual USB Output | Fast Charging | Compact Power Bank for iPhone, Samsung & More",
+    "image": "https://m.media-amazon.com/images/I/416aQh0jq4L._SX342_SY445_QL70_FMwebp_.jpg",
+    "image2": "https://m.media-amazon.com/images/I/61E2tfmH5zL._SX342_.jpg",
+    "image3": "https://m.media-amazon.com/images/I/71zchxEgn2L._SX342_.jpg",
+    "price": "$29.99",
+    "rating": 1.2,
+    "description": "tay powered wherever you go with the Anker PowerCore Slim. This 10,000mAh portable power bank offers dual USB output and fast-charging technology to keep your devices charged quickly. Its slim, compact profile fits easily in any bag or pocket, making it perfect for travel, commutes, or emergency backup power..",
+    "specs": {
+      "capacity": "10000 mAh",
+      "output_ports": 2,
+      "fast_charging": true
+    }
+  }
+  
+]

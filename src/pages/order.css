@@ -1,0 +1,79 @@
+.order-page {
+  margin-top: 60px;
+  /* padding: 20px; */
+  /* background-color: #f1f3f6; */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.order-message {
+  text-align: center;
+  font-size: 18px;
+  padding: 40px;
+  color: #555;
+}
+
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.order-card {
+  display: flex;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  align-items: center;
+  gap: 15px;
+}
+
+.order-image {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.order-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #212121;
+}
+
+.order-price {
+  font-size: 14px;
+  color: #388e3c;
+}
+
+.order-cancel-button {
+  padding: 6px 12px;
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  width: fit-content;
+}
+
+.order-cancel-button:hover {
+  background-color: #b71c1c;
+}
+
+.order-total-box {
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: right;
+  color: #212121;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+}

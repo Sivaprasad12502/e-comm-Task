@@ -1,0 +1,39 @@
+.collection-wrapper{
+     margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+}
+.collection-heading h1{
+    font-size: medium;
+    margin-left: 20px;
+    text-decoration: underline;
+}
+.collection-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.message-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: calc(100vh - 100px);
+}
+@media screen and (min-width:760px) {
+.collection-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    padding: 20px;
+}
+    
+}
+@media screen and (min-width:1020px) {
+ .collection-container{
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+ }
+    
+}
